@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+# Ultimate Vocal Remover checkout used for reference; app.py doesn't import it
+uvr/
+# pip install log
+4.0
+*.lnk
+*.wav
+*.mp3
+*.flac
+*.zip
